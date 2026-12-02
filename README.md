@@ -1,14 +1,52 @@
-# KILLO HEMA KOTI JANARDHAN PADAL
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102637,100:237D83&amp;height=120&amp;section=header" width="100%" alt="Profile header">
+  <h1>KILLO HEMA KOTI JANARDHAN PADAL</h1>
+  <p><strong>Aspiring Forward Deployed Engineer</strong></p>
+  <p>Mechanical Engineering · Data Analytics · Software Development</p>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1600&amp;color=9AEEE2&amp;background=102637&amp;repeat=true&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=52&amp;lines=Who+uses+this+every+day%3F;Where+does+the+work+slow+down%3F;How+will+we+know+it+helped%3F" alt="Who uses this every day? Where does the work slow down? How will we know it helped?">
+  <p>
+    <a href="https://github.com/hemakoti18"><img src="https://img.shields.io/badge/GitHub-hemakoti18-102637?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub profile"></a>
+    <img src="https://img.shields.io/badge/Focus-Forward%20Deployed%20Engineering-237D83?style=flat-square" alt="Forward Deployed Engineering">
+  </p>
+</div>
 
-**Aspiring Forward Deployed Engineer** · Mechanical engineering and data analytics
-
-![Who uses this every day? Where does the work slow down? How will we know it helped?](https://readme-typing-svg.demolab.com/?size=20&duration=2200&pause=1200&color=9AEEE2&background=102637&repeat=false&center=true&vCenter=true&width=500&height=46&lines=Who+uses+this+every+day%3F;Where+does+the+work+slow+down%3F;How+will+we+know+it+helped%3F)
+## About me
 
 I approach software development with a problem-solving mindset, focusing on building practical solutions that deliver real value. Before developing a feature, form, or dashboard, I aim to understand the user's needs, identify the problem, and determine how technology can simplify workflows and improve decision-making.
 
 My goal is to bridge the gap between technical solutions and real-world business challenges by creating scalable, user-focused, and impactful applications.
 
-[Hands-on stack](#hands-on-stack) · [Selected work](#selected-work) · [Engineering roadmap](#engineering-roadmap)
+**Understand the workflow → Build the solution → Test with users → Measure the impact**
+
+[Featured projects](#featured-projects) · [Hands-on stack](#hands-on-stack) · [Selected work](#selected-work) · [Engineering roadmap](#engineering-roadmap)
+
+## Featured projects
+
+Projects focused on practical problems in healthcare and education.
+
+### [Aarogya Drishti](https://github.com/hemakoti18/Arogyadrishti) · Digital healthcare and AI-assisted screening
+
+A screening-to-care platform developed for AAROHAN 2026 to help healthcare teams coordinate oral health screening, clinical review, referrals and patient follow-up in one workspace.
+
+- **Solution:** Multilingual patient workflows, oral-image quality checks, research-stage AI screening assistance, clinician review and follow-up tracking.
+- **Intended impact:** Improve continuity of care, make pending referrals easier to track and support healthcare workers in areas with connectivity or language barriers.
+- **Tech stack:** React, TypeScript, Vite, Node.js, Supabase, PostgreSQL, MobileNetV3, Playwright.
+- **Status:** Hosted pilot; AI predictions remain under validation and require clinician review.
+
+[![Source code](https://img.shields.io/badge/Source%20code-GitHub-102637?style=flat-square&logo=github)](https://github.com/hemakoti18/Arogyadrishti) [![Hosted pilot](https://img.shields.io/badge/Hosted%20pilot-Open%20app-237D83?style=flat-square&logo=render&logoColor=white)](https://aarogya-drishti-om9g.onrender.com/)
+
+---
+
+### [Smart YTC Attendance Portal](https://github.com/hemakoti18/YTC-Attendance-Portal) · Education and workflow automation
+
+A browser-based student management application designed for instructors at Aarohan Institution, Pedabayalu, to simplify daily attendance and student performance tracking.
+
+- **Solution:** Date- and session-based attendance, live statistics, student enrollment, attendance history, performance dashboards and CSV reporting.
+- **Intended impact:** Reduce manual record-keeping, simplify attendance reporting and help instructors identify students who may need additional support.
+- **Tech stack:** HTML5, CSS3, JavaScript, browser localStorage.
+- **Status:** Browser-based implementation with local persistence; shared backend and server-side authentication are not yet implemented.
+
+[![Source code](https://img.shields.io/badge/Source%20code-GitHub-102637?style=flat-square&logo=github)](https://github.com/hemakoti18/YTC-Attendance-Portal)
 
 ## Hands-on stack
 
@@ -39,6 +77,8 @@ One detail matters during roll call. A student can be **present**, **absent** or
 
 ## Engineering roadmap
 
+Technologies and practices I plan to deepen, rather than a claim of proficiency in every tool listed.
+
 ![TypeScript, React, FastAPI, PostgreSQL, Linux, Bash, Docker, AWS, GitHub Actions, Terraform, Kubernetes and Grafana](https://skillicons.dev/icons?i=ts,react,fastapi,postgres,linux,bash,docker,aws,githubactions,terraform,kubernetes,grafana&perline=6)
 
 My next milestone is to give AttendEase a shared **FastAPI** backend and **PostgreSQL** database. A teacher should be able to correct a mark on a laptop, refresh the roster on a second device and see the updated status. I'd then ask a teacher to try it during roll call and compare completion times with their current process.
@@ -59,6 +99,14 @@ My next milestone is to give AttendEase a shared **FastAPI** backend and **Postg
 
 </details>
 
+## Connect
+
 I'm interested in early-career engineering roles where I can build software alongside the people using it, especially in manufacturing and education.
 
+[GitHub profile](https://github.com/hemakoti18) · [Explore my repositories](https://github.com/hemakoti18?tab=repositories)
+
 <!-- [Connect on LinkedIn](YOUR_LINKEDIN_URL) -->
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102637,100:237D83&amp;height=85&amp;section=footer" width="100%" alt="Profile footer">
+</div>
